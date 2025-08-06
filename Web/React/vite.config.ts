@@ -22,6 +22,7 @@ export default defineConfig({
       input: {
         index: path.resolve(__dirname, 'index.html'),
         mobile: path.resolve(__dirname, 'mobile.html'),
+        test: path.resolve(__dirname, 'test.html'),
       },
     },
   },

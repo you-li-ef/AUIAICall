@@ -8,6 +8,6 @@ if (!root) throw new Error('root element not found');
 addRootClass(root);
 createRoot(root).render(
   <I18nProvider>
-    <App />
+    <App shareToken={new URLSearchParams(location.search).get("token") || ""} />
   </I18nProvider>
 );
